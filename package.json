@@ -1,0 +1,29 @@
+{
+  "name": "zoozoofeed",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "NODE_OPTIONS=--max-http-header-size=65536 next dev -p ${PORT:-3000}",
+    "build": "next build",
+    "start": "NODE_OPTIONS=--max-http-header-size=65536 next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "lucide-react": "^0.471.1",
+    "next": "^16.2.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "yahoo-finance2": "^2.13.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "15.2.4",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
